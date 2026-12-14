@@ -2,7 +2,7 @@
 
 ### QA Lead | Senior QA Automation Engineer | SDET | Test Automation Architecture
 
-Software Quality Engineer with 13+ years of experience in software testing and quality engineering, including 5+ years in test automation.
+Software Quality Engineer with 15 years of experience in software testing and quality engineering, including 5+ years in test automation.
 
 I specialize in building maintainable automation frameworks, improving test coverage, and establishing reliable quality engineering practices across enterprise, telecommunications, government, and e-commerce platforms.
 
